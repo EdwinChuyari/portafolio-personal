@@ -1,0 +1,9 @@
+services:
+  porfolio:
+    build: .
+    image: edwinchuyari/porfolio:latest
+    container_name: porfolio
+    restart: unless-stopped
+    ports:
+      # El proxy inverso del VPS (nginx en 80/443) reenvía el dominio aquí.
+      - "${PORT_HTTP:-8080}:80"

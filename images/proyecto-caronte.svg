@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Diagrama de capas Docker del proyecto Caronte">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1e4a"/>
+      <stop offset="0.55" stop-color="#142960"/>
+      <stop offset="1" stop-color="#0f3b5c"/>
+    </linearGradient>
+    <pattern id="rejilla" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+    </pattern>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="flecha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#fondo)"/>
+  <rect width="800" height="450" fill="url(#rejilla)"/>
+
+  <text x="40" y="54" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800">CARONTE</text>
+  <text x="40" y="80" fill="#93c5fd" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" letter-spacing="1.5">DOCKER POR CAPAS · UBUNTU · DOCKER COMPOSE</text>
+
+  <!-- Capa base -->
+  <g filter="url(#sombra)">
+    <rect x="40" y="120" width="150" height="78" rx="12" fill="#1d4ed8"/>
+    <rect x="40" y="120" width="150" height="78" rx="12" fill="none" stroke="#60a5fa" stroke-width="1.5"/>
+  </g>
+  <text x="115" y="153" text-anchor="middle" fill="#ffffff" font-family="system-ui, Arial, sans-serif" font-size="17" font-weight="700">base</text>
+  <text x="115" y="174" text-anchor="middle" fill="#dbeafe" font-family="system-ui, Arial, sans-serif" font-size="11">Ubuntu · SSH · sudo</text>
+  <text x="115" y="189" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, Arial, sans-serif" font-size="10">puerto 2222 → 22</text>
+
+  <!-- Capa ciber -->
+  <g filter="url(#sombra)">
+    <rect x="235" y="120" width="150" height="78" rx="12" fill="#0e7490"/>
+    <rect x="235" y="120" width="150" height="78" rx="12" fill="none" stroke="#67e8f9" stroke-width="1.5"/>
+  </g>
+  <text x="310" y="153" text-anchor="middle" fill="#ffffff" font-family="system-ui, Arial, sans-serif" font-size="17" font-weight="700">ciber</text>
+  <text x="310" y="174" text-anchor="middle" fill="#cffafe" font-family="system-ui, Arial, sans-serif" font-size="11">ufw · nmap</text>
+  <text x="310" y="189" text-anchor="middle" fill="#a5f3fc" font-family="system-ui, Arial, sans-serif" font-size="10">firewall + puertos</text>
+
+  <!-- Capa nginx -->
+  <g filter="url(#sombra)">
+    <rect x="430" y="120" width="150" height="78" rx="12" fill="#15803d"/>
+    <rect x="430" y="120" width="150" height="78" rx="12" fill="none" stroke="#86efac" stroke-width="1.5"/>
+  </g>
+  <text x="505" y="153" text-anchor="middle" fill="#ffffff" font-family="system-ui, Arial, sans-serif" font-size="17" font-weight="700">nginx</text>
+  <text x="505" y="174" text-anchor="middle" fill="#dcfce7" font-family="system-ui, Arial, sans-serif" font-size="11">HTTPS autofirmado</text>
+  <text x="505" y="189" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, Arial, sans-serif" font-size="10">80 · 443</text>
+
+  <!-- Capa js -->
+  <g filter="url(#sombra)">
+    <rect x="625" y="120" width="135" height="78" rx="12" fill="#b45309"/>
+    <rect x="625" y="120" width="135" height="78" rx="12" fill="none" stroke="#fcd34d" stroke-width="1.5"/>
+  </g>
+  <text x="692" y="153" text-anchor="middle" fill="#ffffff" font-family="system-ui, Arial, sans-serif" font-size="17" font-weight="700">js</text>
+  <text x="692" y="174" text-anchor="middle" fill="#fef3c7" font-family="system-ui, Arial, sans-serif" font-size="11">Node · React</text>
+  <text x="692" y="189" text-anchor="middle" fill="#fde68a" font-family="system-ui, Arial, sans-serif" font-size="10">3000 · build</text>
+
+  <!-- Flechas base -> ciber -> nginx -> js -->
+  <line x1="190" y1="159" x2="233" y2="159" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#flecha)"/>
+  <line x1="385" y1="159" x2="428" y2="159" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#flecha)"/>
+  <line x1="580" y1="159" x2="623" y2="159" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#flecha)"/>
+
+  <!-- Postgres -->
+  <g filter="url(#sombra)">
+    <rect x="235" y="285" width="345" height="86" rx="12" fill="#4c1d95"/>
+    <rect x="235" y="285" width="345" height="86" rx="12" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
+  </g>
+  <text x="407" y="319" text-anchor="middle" fill="#ffffff" font-family="system-ui, Arial, sans-serif" font-size="17" font-weight="700">postgres</text>
+  <text x="407" y="341" text-anchor="middle" fill="#ede9fe" font-family="system-ui, Arial, sans-serif" font-size="11">PostgreSQL 16 · usuario y base creados por el entrypoint</text>
+  <text x="407" y="357" text-anchor="middle" fill="#ddd6fe" font-family="system-ui, Arial, sans-serif" font-size="10">puerto 5432 · volumen pgdata</text>
+
+  <!-- Rama ciber -> postgres -->
+  <path d="M 310 198 L 310 250 L 407 250 L 407 283" fill="none" stroke="#c4b5fd" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#flecha)"/>
+
+  <!-- Pie -->
+  <text x="40" y="425" fill="#93c5fd" font-family="system-ui, Arial, sans-serif" font-size="12">Cada capa hereda el entrypoint de la anterior · logs compartidos en logs.txt</text>
+</svg>
